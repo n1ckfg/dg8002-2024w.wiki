@@ -1,6 +1,6 @@
 Hello Students!
 
-MDM 13.0 cohort member James Rowan is hosting a tour of SIRT -- [The Screen Industries Research & Training Centre](https://www.sirtcentre.com/) - located at Toronto Pinewood Studios. 
+MDM 13.0 cohort member James Rowan is hosting a tour of SIRT -- [The Screen Industries Research & Training Centre](https://www.sirtcentre.com) - located at Toronto Pinewood Studios, Friday, February 9th at 2:00pm. 
 
 Originally this was just going to be for 13.0 as part of their collaborative workshop course, but we have some extra space and wanted to open it up to you. 
 
