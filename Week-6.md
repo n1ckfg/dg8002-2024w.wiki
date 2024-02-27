@@ -1,1 +1,1 @@
-* [Pinopticon project outline](https://docs.google.com/document/d/1KXIT8upQZpAFgkXx0y5FfmN2XXy_hX92Fabc1X3PzTs/edit)
+* [Pinopticon project outline](https://docs.google.com/document/d/11LkOj4A3lY4CQJ8ZHIoB6IetPaTnD6l9CFfUXkcA8ck/edit)
