@@ -1,0 +1,1 @@
+* (Pinopticon project outline)[https://docs.google.com/document/d/1KXIT8upQZpAFgkXx0y5FfmN2XXy_hX92Fabc1X3PzTs/edit]
