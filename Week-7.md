@@ -11,3 +11,10 @@ Public Roadmaps
 * [Unreal](https://portal.productboard.com/epicgames/1-unreal-engine-public-roadmap/tabs/94-forward-looking)
 * [Unity](https://unity.com/roadmap/unity-platform)
 
+p5.js MediaPipe examples
+* [Face mesh](https://editor.p5js.org/n1ckfg/sketches/q3dgPtP2_)
+* [Face, body, hands](https://editor.p5js.org/n1ckfg/sketches/PdscUZcp1)
+
+Misc
+* [CultureHub LiveLab](https://livelab.app/)
+
