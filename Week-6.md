@@ -5,7 +5,7 @@ Project outline examples
 Misc
 * https://www.instagram.com/rakelmeyers/
 * [Unreal for low-end machines](https://fox-gieg.com/tutorials/2020/unreal-for-igpu/)
-* [Online vanilla C++ editor](https://www.onlinegdb.com/)
+* [OnlineGDB: browser vanilla C++ editor](https://www.onlinegdb.com/)
 * https://github.com/github/gitignore/blob/main/Unity.gitignore
 * https://glyphsapp.com/learn
 * https://derivative.ca/community-post/asset/fluid-simulation-component/65741
