@@ -20,3 +20,5 @@ Misc
 * https://www.raspberrypi.com/software/
 
 * https://developer.apple.com/augmented-reality/tools/
+
+* [p5.js camera examples](https://kylemcdonald.github.io/cv-examples/)
