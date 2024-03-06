@@ -23,3 +23,4 @@ Misc
 * https://livelab.app/?room=Rray6ZSn8JVB7g1W
 * [Projection mapping in Touch Designer](https://docs.derivative.ca/Palette:camSchnappr)
 * [JS pitch detector example](https://alexanderell.is/posts/tuner/)
+* [Satin](https://github.com/Hi-Rez/Satin)
