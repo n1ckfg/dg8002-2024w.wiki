@@ -24,3 +24,5 @@ Misc
 * [p5.js camera examples](https://kylemcdonald.github.io/cv-examples/)
 
 * https://livelab.app/?room=Rray6ZSn8JVB7g1W
+
+* https://docs.derivative.ca/Palette:camSchnappr
