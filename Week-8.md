@@ -3,3 +3,7 @@
 * [node.js template example](https://github.com/n1ckfg/node-template)
 * [node.js project example](https://github.com/n1ckfg/LightningLoops)
 * [Colab example snippets](https://colab.research.google.com/drive/1itYM7zudbIsrdFQySnXVzuLJJLJkafJ6)
+
+Project outline examples
+* [Pinopticon project outline](https://docs.google.com/document/d/11LkOj4A3lY4CQJ8ZHIoB6IetPaTnD6l9CFfUXkcA8ck/edit)
+* [VISTA project proposal](https://fox-gieg.com/dg8002/files/fox-gieg_vista%20statement%20v009.pdf)
