@@ -1,7 +1,8 @@
 * [Replit](https://replit.com/)
 * [JS pitch detection](https://blosmusic.github.io/pitch-detection/)
 * [node.js template example](https://github.com/n1ckfg/node-template)
-* [node.js project example](https://github.com/n1ckfg/LightningLoops)
+* [node.js drawing example](https://github.com/n1ckfg/node-drawing)
+* [node.js advanced example](https://github.com/n1ckfg/LightningLoops)
 * [Colab example snippets](https://colab.research.google.com/drive/1itYM7zudbIsrdFQySnXVzuLJJLJkafJ6)
 
 Project outline examples
