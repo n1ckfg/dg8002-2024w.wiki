@@ -3,10 +3,11 @@
 
 * [Colab example snippets](https://colab.research.google.com/drive/1itYM7zudbIsrdFQySnXVzuLJJLJkafJ6)
 
-Node.js
-* [node.js template example &mdash; start here](https://github.com/n1ckfg/node-template)
-* [node.js drawing example &mdash; intermediate](https://github.com/n1ckfg/node-drawing)
-* [node.js client-side ML example &mdash; advanced](https://github.com/n1ckfg/LightningLoops)
+node.js
+* node.js template example &mdash; start here: [GitHub](https://github.com/n1ckfg/node-template) | [Glitch](https://glitch.com/edit/#!/node-template-test)
+* node.js drawing example &mdash; intermediate: [GitHub](https://github.com/n1ckfg/node-drawing) | [Glitch](https://glitch.com/edit/#!/node-drawing-test)
+* node.js sql example &mdash; intermediate: [GitHub](https://node-sql-test.glitch.me) | [Glitch](https://glitch.com/edit/#!/node-sql-test)
+* node.js client-side ML example &mdash; advanced/weird: [GitHub](https://github.com/n1ckfg/LightningLoops) | [Glitch](https://glitch.com/edit/#!/lightningloops)
 
 Project outline examples
 * [Pinopticon project outline](https://docs.google.com/document/d/11LkOj4A3lY4CQJ8ZHIoB6IetPaTnD6l9CFfUXkcA8ck/edit)
