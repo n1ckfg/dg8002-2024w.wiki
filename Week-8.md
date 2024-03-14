@@ -1,9 +1,12 @@
 * [Replit](https://replit.com/)
 * [JS pitch detection](https://blosmusic.github.io/pitch-detection/)
-* [node.js template example](https://github.com/n1ckfg/node-template)
+
+* [Colab example snippets](https://colab.research.google.com/drive/1itYM7zudbIsrdFQySnXVzuLJJLJkafJ6)
+
+Node.js
+* [node.js template example &mdash; start here](https://github.com/n1ckfg/node-template)
 * [node.js drawing example](https://github.com/n1ckfg/node-drawing)
 * [node.js advanced example](https://github.com/n1ckfg/LightningLoops)
-* [Colab example snippets](https://colab.research.google.com/drive/1itYM7zudbIsrdFQySnXVzuLJJLJkafJ6)
 
 Project outline examples
 * [Pinopticon project outline](https://docs.google.com/document/d/11LkOj4A3lY4CQJ8ZHIoB6IetPaTnD6l9CFfUXkcA8ck/edit)
