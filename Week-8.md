@@ -6,7 +6,7 @@
 node.js
 * node.js template example &mdash; start here: [GitHub](https://github.com/n1ckfg/node-template) | [Glitch](https://glitch.com/edit/#!/node-template-test)
 * node.js drawing example &mdash; intermediate: [GitHub](https://github.com/n1ckfg/node-drawing) | [Glitch](https://glitch.com/edit/#!/node-drawing-test)
-* node.js SQLite example &mdash; intermediate: [GitHub](https://github.com/n1ckfg/node-sqlite) | [Glitch](https://glitch.com/edit/#!/node-sqlite-test)
+* node.js SQLite example &mdash; intermediate: [GitHub](https://github.com/n1ckfg/node-sqlite) | [Glitch](https://glitch.com/edit/#!/node-sqlite-survey-test)
 * node.js client-side ML example &mdash; advanced/weird: [GitHub](https://github.com/n1ckfg/LightningLoops) | [Glitch](https://glitch.com/edit/#!/lightningloops)
 
 Project outline examples
