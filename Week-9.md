@@ -4,8 +4,8 @@
 * [Blender OpenStreetMap](https://prochitecture.gumroad.com/l/blender-osm)
 
 Photogrammetry
-* [Agisoft Metashape]() 
+* [Agisoft Metashape](https://www.agisoft.com/) 
 * [Epic RealityCapture](https://www.capturingreality.com) 
-* [Meshroom]()
+* [Meshroom](https://alicevision.org/#meshroom)
 * [RealityScan, photogrammetry for iOS](https://www.unrealengine.com/en-US/realityscan)
 * [Polycam for iOS](https://poly.cam/) &mdash; photogrammetry is paid per-use, Apple lidar is free
