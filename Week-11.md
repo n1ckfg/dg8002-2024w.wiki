@@ -1,3 +1,3 @@
 * https://tailscale.com/
 * https://mirror-networking.gitbook.io/docs/hosting/server-hosting
-* https://mirror-networking.com/
+* * node.js SQLite example &mdash; intermediate: [GitHub](https://github.com/n1ckfg/node-sqlite) | [Glitch](https://glitch.com/edit/#!/node-sqlite-survey-test)
